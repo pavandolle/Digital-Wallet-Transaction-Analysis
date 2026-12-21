@@ -1,7 +1,6 @@
 # 💳 Digital Wallet Transaction Analysis
 
-### End-to-End Data Analytics Project | SQL | Excel | Power BI
-
+### Digital Wallet & Transaction Analysis using SQL and Power BI | Data Cleaning, Transaction Insights, KPI Analysis, and Interactive Dashboard.
 ## 📌 Project Overview
 
 This project focuses on analyzing digital wallet transaction data to understand transaction performance, payment trends, customer behaviour, and merchant performance.
