@@ -264,7 +264,8 @@ The analysis can help businesses:
 
 Add your Power BI dashboard screenshot below.
 
-![Digital Wallet Dashboard](Dashboard_Screenshots/Dashboard.png)
+![Digital Wallet Dashboard](Dashboard.png)
+
 
 ---
 
